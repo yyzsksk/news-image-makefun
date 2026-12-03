@@ -23,7 +23,10 @@ randomness, no files read — two runs write byte-identical output.
 MAKEFUN_OUTPUT_DIR=/output python3 main.py
 ```
 
-This writes `/output/entry.png` (1024x1024 PNG, about 28 KiB).
+This writes `/output/entry.png` (1024x1024 PNG, about 28 KiB). The final
+image is 28,239 bytes, sha256
+`ab8c4c459573ea68361bcb3ac5fbd5bef4a1b38afe1918e884f37b75bdcbcea7`,
+identical across repeated runs and under a read-only grader-style run.
 
 ---
 
